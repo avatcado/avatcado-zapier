@@ -1,0 +1,30 @@
+{
+  "name": "@avatcado/zapier",
+  "version": "0.1.0",
+  "description": "Check VAT, GST and EORI numbers, look up tax rates and monitor delivery failures in Zapier.",
+  "author": "Remco de Jongh",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avatcado/avatcado-zapier.git"
+  },
+  "homepage": "https://github.com/avatcado/avatcado-zapier#readme",
+  "bugs": "https://github.com/avatcado/avatcado-zapier/issues",
+  "main": "index.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "test": "node --require ./scripts/no-network.cjs --test --test-reporter=tap tests/*.test.js",
+    "example": "node --require ./scripts/no-network.cjs examples/supplier-review.js",
+    "check": "sh scripts/check.sh"
+  },
+  "dependencies": {
+    "@avatcado/node": "^0.10.0",
+    "zapier-platform-core": "19.4.0"
+  },
+  "devDependencies": {
+    "zapier-platform-cli": "19.4.0"
+  }
+}
