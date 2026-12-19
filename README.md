@@ -9,7 +9,7 @@
 Check VAT, GST and EORI registrations from a form, CRM or spreadsheet. Route missing registry answers to a follow-up list, look up a country's standard rate and alert an operator to failed webhook deliveries.
 
 **Availability**
-This is a local development candidate. The integration has no public Zapier listing yet. The [offline example](examples/supplier-review.js) runs without an Avatcado key or a Zapier account. Hosted use requires access to a registered version through its owner. This repository is a Zapier CLI application. There is no separate npm connector to install.
+This guide covers local development and private Zapier installations. There is no public Zapier listing yet. The [offline example](examples/supplier-review.js) runs without an Avatcado key or a Zapier account. Hosted use requires access to a registered version through its owner. This repository is a Zapier CLI application. There is no separate npm connector to install.
 
 [Avatcado](https://www.avatcado.com) · [Get an API key](https://www.avatcado.com/dashboard/keys) · [API documentation](https://docs.avatcado.com) · [Node SDK](https://github.com/avatcado/avatcado-node) · [Release history](CHANGELOG.md)
 
