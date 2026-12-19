@@ -1,5 +1,7 @@
 # Avatcado for Zapier
 
+<img src="https://www.avatcado.com/logo-512.png" width="64" height="64" alt="" />
+
 [![CI](https://github.com/avatcado/avatcado-zapier/actions/workflows/ci.yml/badge.svg)](https://github.com/avatcado/avatcado-zapier/actions/workflows/ci.yml)
 [![Node.js 22](https://img.shields.io/badge/Node.js-22-43853d)](https://docs.zapier.com/integrations/build-cli/overview)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
